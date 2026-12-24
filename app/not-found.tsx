@@ -1,0 +1,1 @@
+export default function Missing(){return <main className="page"><p className="eyebrow">404 / A MISSING PAGE</p><h1>这一页，还没写下。</h1><p>日记可能尚未发布，或已经收起。</p><a className="button" href="/diary">回到日记 ↗</a></main>}
